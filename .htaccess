@@ -1,0 +1,21 @@
+# Enable URL rewriting
+RewriteEngine On
+RewriteBase /~iee2021156/plakoto/
+
+# API Routes
+RewriteRule ^api/auth/login$ api/authentication.php [L]
+RewriteRule ^api/auth/player/(.*)$ api/authentication.php [L]
+RewriteRule ^api/game/start$ api/thegame.php [L]
+RewriteRule ^api/game/join$ api/thegame.php [L]
+RewriteRule ^api/game/state/(.*)$ api/thegame.php [L]
+RewriteRule ^api/game/rollDice$ api/thegame.php [L]
+RewriteRule ^api/game/move$ api/thegame.php [L]
+RewriteRule ^api/game/waiting$ api/thegame.php [L]
+RewriteRule ^api/game/player/(.*)$ api/thegame.php [L]
+# Allow direct access to index
+DirectoryIndex index.html index.php
+
+# CORS headers
+Header always set Access-Control-Allow-Origin "*"
+Header always set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+Header always set Access-Control-Allow-Headers "Content-Type, Authorization"
