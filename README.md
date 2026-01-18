@@ -4,6 +4,8 @@ A small web implementation of **Plakoto** (a backgammon variant) using **PHP + M
 
 Game rules and state live server-side (PHP). The browser auto-refreshes the game state via polling (~every 1s) so both players stay in sync.
 
+🌐 **Live Site:** https://users.it.teithe.gr/~iee2021156/plakoto/
+
 ---
 
 ## Tech stack
